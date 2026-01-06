@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ONG GAPAR</title>
+  <meta name="description" content="ONG de proteção animal — adoção, voluntariado e doações para cães e gatos." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="images/logo.png" alt="Logo ONG GAPAR" class="logo" />
+      <nav class="nav">
+        <a href="#home">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#adote">Adote</a>
+        <a href="#voluntario">Voluntarie-se</a>
+        <a href="#doar">Doar</a>
+        <a href="#contato" class="btn">Contato</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Salve uma vida — adote um amigo</h1>
+          <p>Somos a ONG GAPAR - Grupo de Apoio e Proteção aos Animais de Rua. Resgatamos, cuidamos e encontramos lares cheios de amor para cães e gatos.</p>
+          <a href="#adote" class="primary">Ver animais para adoção</a>
+        </div>
+        <div class="hero-image">
+          <img src="images/dog1.jpg" alt="Cão resgatado" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="container section">
+      <h2>Quem Somos</h2>
+      <p>Nós somos uma equipe de voluntários dedicada ao resgate, recuperação e adoção de cães e gatos. Trabalhamos com castração, cuidados veterinários e conscientização.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Missão</h3>
+          <p>Encontrar lares responsáveis e promover bem-estar animal.</p>
+        </article>
+        <article class="card">
+          <h3>Visão</h3>
+          <p>Uma comunidade onde todos os animais tenham amor e abrigo.</p>
+        </article>
+        <article class="card">
+          <h3>Valores</h3>
+          <p>Respeito, responsabilidade e transparência.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Adote -->
+    <section id="adote" class="container section">
+      <h2>Animais para Adoção</h2>
+      <p>Conheça alguns dos nossos peludos buscando um lar.</p>
+      <div class="grid">
+        <article class="pet-card">
+          <img src="images/dog1.jpg" alt="Rex - cachorro para adoção" />
+          <h3>Rex</h3>
+          <p>Raça: SRD • Idade: 2 anos • Porte: Médio</p>
+          <button class="outline" data-pet="Rex">Quero adotar</button>
+        </article>
+
+        <article class="pet-card">
+          <img src="images/cat1.jpg" alt="Mimi - gata para adoção" />
+          <h3>Mimi</h3>
+          <p>Raça: SRD • Idade: 1 ano • Porte: Pequeno</p>
+          <button class="outline" data-pet="Mimi">Quero adotar</button>
+        </article>
+
+        <!-- Duplique estas cards com suas fotos e info -->
+      </div>
+    </section>
+
+    <!-- Voluntário -->
+    <section id="voluntario" class="container section">
+      <h2>Seja Voluntário</h2>
+      <p>Tem tempo e vontade de ajudar? Aceitamos voluntários para resgates, abrigo, eventos e redes sociais.</p>
+      <a href="#contato" class="primary">Quero ser voluntário</a>
+    </section>
+
+    <!-- Doar -->
+    <section id="doar" class="container section donate">
+      <h2>Doações</h2>
+      <p>Sua contribuição faz a diferença — rações, medicamentos e recursos para tratamentos.</p>
+      <div class="donation-methods">
+        <div class="donation">
+          <h3>Pix</h3>
+          <p><strong>chave:</strong> 000.000.000-00</p>
+        </div>
+        <div class="donation">
+          <h3>Transferência</h3>
+          <p>Banco: Exemplo • Agência: 0000 • Conta: 00000-0</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="container section contact">
+      <h2>Contato</h2>
+      <p>Entre em contato para adoção, dúvidas ou parcerias.</p>
+
+      <!-- Formulário (sem backend local) - veja instruções abaixo para ativar envio real -->
+      <form id="contactForm" class="form" action="https://formspree.io/f/yourFormId" method="POST">
+        <label>
+          Nome
+          <input type="text" name="nome" required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          Assunto
+          <input type="text" name="assunto" required />
+        </label>
+
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="5" required></textarea>
+        </label>
+
+        <button type="submit" class="primary">Enviar mensagem</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> contato@onggapar.com</p>
+        <p><strong>Telefone:</strong> (00) 0000-0000</p>
+        <p><strong>Endereço:</strong> Rua xxx, 123 — Acopiara, Ceará</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> ONG GAPAR — Todos os direitos reservados.</p>
+      <p class="small">Feito com carinho por voluntário.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
